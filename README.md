@@ -73,13 +73,15 @@ Software development focused on photography, creative digital tools, web technol
 
 ## 📊 GitHub Analytics
 
+## 📊 GitHub Analytics
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=alexred20759&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=263746&title_color=00D4FF&icon_color=3B82F6&text_color=C9D1D9" height="180" />
+<img src="./profile/stats.svg" height="180" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexred20759&layout=compact&theme=tokyonight&hide_border=true&bg_color=263746&title_color=00D4FF&text_color=C9D1D9" height="180" />
+<img src="./profile/top-langs.svg" height="180" />
 
 </div>
 
