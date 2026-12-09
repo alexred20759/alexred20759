@@ -71,7 +71,6 @@ Software development focused on photography, creative digital tools, web technol
 
 ---
 
-## 📊 GitHub Analytics
 
 ## 📊 GitHub Analytics
 
